@@ -1,0 +1,2 @@
+# Project29_Predictive_Maintenance_MultiClassClassification
+Predictive Maintenance for machinery (multi class classification)
